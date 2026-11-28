@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "tomatomod",
+  "version": "${version}",
+  "name": "Tomato Monster",
+  "description": "야생에서 만날 수 있는 토마토 몬스터! 때리면 토마토를 던집니다.",
+  "authors": ["Me"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.tomatomod.TomatoMod"],
+    "client": ["com.example.tomatomod.client.TomatoModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
